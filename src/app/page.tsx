@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { FactsStrip } from "@/components/sections/FactsStrip";
 import { DbrFeature } from "@/components/sections/DbrFeature";
+import { TheMath } from "@/components/sections/TheMath";
 import { ServicesLedger } from "@/components/sections/ServicesLedger";
 import { TryItLive } from "@/components/sections/TryItLive";
 import { ChatWidget } from "@/components/chat/ChatWidget";
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <FactsStrip />
         <DbrFeature />
+        <TheMath />
         <ServicesLedger />
         <TryItLive />
       </main>

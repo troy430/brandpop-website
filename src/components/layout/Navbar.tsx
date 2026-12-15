@@ -6,6 +6,7 @@ import Link from "next/link";
 import { SITE } from "@/lib/site";
 
 const navLinks = [
+  { label: "the math", href: "/#math" },
   { label: "services", href: "/#services" },
   { label: "try it live", href: "/#try" },
 ];
