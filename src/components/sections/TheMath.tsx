@@ -7,7 +7,7 @@ const fmt = (n: number) => n.toLocaleString("en-US");
 export function TheMath() {
   const [leads, setLeads] = useState(2000);
   const [value, setValue] = useState(10000);
-  const [rate, setRate] = useState(1);
+  const [rate, setRate] = useState(2);
   const [close, setClose] = useState(25);
 
   const appts = Math.round((leads * rate) / 100);
@@ -155,7 +155,7 @@ export function TheMath() {
         </div>
 
         <p className="mt-9 border-t border-dashed border-rule pt-5 font-mono text-[12.5px] leading-[1.9] text-ink-soft">
-          <span className="star-mark">*</span> 1% is a planning rate, not a
+          <span className="star-mark">*</span> 2% is a planning rate, not a
           promise. it’s what we’d expect from a decent list: real estimates
           given to real people, not a pile of names nobody recognizes. a stale
           list will do worse. a warm list can do better. these are revenue

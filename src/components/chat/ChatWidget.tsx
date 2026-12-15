@@ -203,13 +203,27 @@ function Bubble({ role, content }: ChatMessage) {
   return (
     <div className={role === "user" ? "text-right" : ""}>
       <span
-        className={`inline-block max-w-[85%] whitespace-pre-wrap rounded-[14px] px-3.5 py-2.5 text-left font-sans text-[13.5px] font-light leading-[1.45] ${
+        className={`inline-block max-w-[85%] whitespace-pre-wrap break-words [overflow-wrap:anywhere] rounded-[14px] px-3.5 py-2.5 text-left font-sans text-[13.5px] font-light leading-[1.45] ${
           role === "user"
             ? "rounded-br-[4px] bg-lime text-ink"
             : "rounded-bl-[4px] bg-night-soft text-[#E8E8E2]"
         }`}
       >
-        {content}
+        {content.split(/(https?:\/\/[^\s]+)/g).map((part, i) =>
+          /^https?:\/\//.test(part) ? (
+            <a
+              key={i}
+              href={part}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-lime/60 underline-offset-2 hover:decoration-lime"
+            >
+              {part}
+            </a>
+          ) : (
+            part
+          ),
+        )}
       </span>
     </div>
   );

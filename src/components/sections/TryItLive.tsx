@@ -1,15 +1,6 @@
 import { OpenChatButton } from "@/components/chat/OpenChatButton";
 import { SITE } from "@/lib/site";
 
-const industries = [
-  { label: "solar", message: "I run a solar company" },
-  { label: "chiropractic", message: "I run a chiropractic clinic" },
-  { label: "roofing", message: "I run a roofing company" },
-  { label: "HVAC", message: "I run an HVAC company" },
-  { label: "legal", message: "I run a law firm" },
-  { label: "home services", message: "I run a home services business" },
-];
-
 export function TryItLive() {
   return (
     <section
@@ -21,19 +12,18 @@ export function TryItLive() {
         <div>
           <h2 className="mb-[18px] max-w-[24ch] font-serif text-[30px] font-[420] leading-[1.12] tracking-[-0.01em] md:text-[46px]">
             Don’t take our word for it.{" "}
-            <em className="font-[460] italic">Be the lead.</em>
+            <em className="font-[460] italic">Get texted like an old lead.</em>
           </h2>
           <p className="mb-7 max-w-[58ch] text-[16.5px] text-ink-soft">
-            That bubble in the corner isn’t a support widget. It’s the live
-            chat we install on client websites, running here on our own. Pick
-            your industry and it becomes that business’s chat —
-            answering questions, qualifying, booking — so you can feel exactly
-            what your own visitors and leads would get.
+            That bubble in the corner is the same AI we run on client lists.
+            Tell it what you sell and it plays your business, reaching out to
+            someone who got a quote months ago and went quiet. You play that
+            person. Reply however you like and see whether it earns the
+            booking.
           </p>
           <p className="font-mono text-[13px] text-ink-soft">
             <span className="star-mark">*</span>&nbsp; no script, no canned
-            demo. and the reply speed you’ll see is the same engine behind
-            speed to lead.
+            demo. one conversation, one person at a time. never a blast.
           </p>
 
           <div className="mt-8 border-t border-dashed border-rule pt-6">
@@ -55,21 +45,13 @@ export function TryItLive() {
 
         <div className="max-w-[440px] rounded-[22px] bg-night px-[26px] py-[30px] shadow-[0_24px_60px_-12px_rgba(9,9,13,0.45)]">
           <p className="mb-[18px] font-mono text-[11px] uppercase tracking-[0.14em] text-[#F4F4EF]/40">
-            pick your industry — watch it work for your business
+            tell it what you sell — be the lead who went quiet
           </p>
-          <div className="mb-6 flex flex-wrap gap-2">
-            {industries.map((i) => (
-              <OpenChatButton
-                key={i.label}
-                message={i.message}
-                className="rounded-full border border-lime/40 px-3.5 py-1.5 font-mono text-[12px] text-lime transition-colors hover:bg-lime hover:text-ink"
-              >
-                {i.label}
-              </OpenChatButton>
-            ))}
-          </div>
-          <OpenChatButton className="btn-lime w-full px-[26px] py-[13px] text-[15px]">
-            Or just open the chat and talk
+          <OpenChatButton
+            message="Show me how you'd text one of my old leads"
+            className="btn-lime w-full px-[26px] py-[13px] text-[15px]"
+          >
+            Text me like an old lead
           </OpenChatButton>
           <p className="mt-4 text-center font-mono text-[10.5px] tracking-[0.08em] text-[#F4F4EF]/35">
             replies in about a second · that’s the product
