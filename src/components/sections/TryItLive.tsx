@@ -2,11 +2,10 @@ import { OpenChatButton } from "@/components/chat/OpenChatButton";
 import { SITE } from "@/lib/site";
 
 const industries = [
-  { label: "dental", message: "I run a dental practice" },
+  { label: "solar", message: "I run a solar company" },
   { label: "chiropractic", message: "I run a chiropractic clinic" },
   { label: "roofing", message: "I run a roofing company" },
   { label: "HVAC", message: "I run an HVAC company" },
-  { label: "med spa", message: "I run a med spa" },
   { label: "legal", message: "I run a law firm" },
   { label: "home services", message: "I run a home services business" },
 ];
@@ -27,7 +26,7 @@ export function TryItLive() {
           <p className="mb-7 max-w-[58ch] text-[16.5px] text-ink-soft">
             That bubble in the corner isn’t a support widget. It’s the live
             chat we install on client websites, running here on our own. Pick
-            your industry and it becomes that business’s front desk —
+            your industry and it becomes that business’s chat —
             answering questions, qualifying, booking — so you can feel exactly
             what your own visitors and leads would get.
           </p>
@@ -56,7 +55,7 @@ export function TryItLive() {
 
         <div className="max-w-[440px] rounded-[22px] bg-night px-[26px] py-[30px] shadow-[0_24px_60px_-12px_rgba(9,9,13,0.45)]">
           <p className="mb-[18px] font-mono text-[11px] uppercase tracking-[0.14em] text-[#F4F4EF]/40">
-            pick your industry — watch it become your front desk
+            pick your industry — watch it work for your business
           </p>
           <div className="mb-6 flex flex-wrap gap-2">
             {industries.map((i) => (

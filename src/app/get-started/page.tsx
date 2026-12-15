@@ -47,7 +47,7 @@ const guarantees = [
     icon: DollarSign,
     title: "What it costs",
     description:
-      "A campaign fee to build and launch, then $300 per booked appointment. Monthly services are priced on the homepage — no surprises after you sign up.",
+      "Covered on your call with Troy, before you sign anything. No surprises after you sign up.",
   },
   {
     icon: Clock,

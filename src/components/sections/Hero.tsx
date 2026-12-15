@@ -3,20 +3,20 @@ import { SITE } from "@/lib/site";
 const thread = [
   {
     from: "ai",
-    text: "Hi Maria, it’s the team at Summit Dental. You asked about Invisalign a while back — we’re holding a few openings this month. Still curious?",
-    time: "11:41 PM · delivered",
+    text: "Hi Dave, it’s the team at Cascade Solar. You got a quote from us a while back — we’re booking free site visits this month. Still thinking about it?",
+    time: "6:12 PM · delivered",
     delay: "msg-d1",
   },
   {
     from: "lead",
-    text: "oh wow yes actually! i never heard back lol",
-    time: "11:43 PM",
+    text: "yeah we never pulled the trigger. electric bill keeps going up lol",
+    time: "11:41 PM",
     delay: "msg-d2",
   },
   {
     from: "ai",
-    text: "Happens more than you’d think 😅 We have Tuesday 2:15 or Thursday 10:30 for a free consult. Either work?",
-    time: "11:44 PM · delivered",
+    text: "Totally get it. We have Tuesday 2:15 or Thursday 10:30 for the site visit. Either work?",
+    time: "11:42 PM · delivered",
     delay: "msg-d3",
   },
   {
@@ -31,15 +31,15 @@ function SmsExhibit() {
   return (
     <div>
       <p className="mb-2.5 font-mono text-[11.5px] uppercase tracking-[0.14em] text-ink-faint">
-        Exhibit A — real thread, names changed
+        Exhibit A — example thread
       </p>
       <div className="max-w-[400px] rounded-[22px] bg-night px-[22px] pb-[22px] pt-[26px] shadow-[0_24px_60px_-12px_rgba(9,9,13,0.45),0_4px_16px_rgba(9,9,13,0.25)]">
         <div className="mb-1.5 flex items-baseline justify-between border-b border-white/10 pb-3.5">
           <span className="font-sans text-[14px] font-medium text-[#F4F4EF]">
-            Maria Alvarez
+            Dave Mitchell
           </span>
           <span className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-dead">
-            lead · cold 14 months
+            lead · old quote
           </span>
         </div>
         <p className="mb-3 text-center font-mono text-[10px] tracking-[0.08em] text-[#F4F4EF]/35">
@@ -86,14 +86,15 @@ export function Hero() {
         </p>
 
         <h1 className="mb-[30px] font-serif text-[38px] font-[420] leading-[1.08] tracking-[-0.015em] md:text-[64px]">
-          Your front desk went home at five. We just <span className="hl">booked</span>{" "}
-          Mrs.&nbsp;Alvarez for Tuesday.
+          We book the jobs you{" "}
+          <span className="hl">already paid&nbsp;for.</span>
         </h1>
 
         <p className="mb-[38px] max-w-[52ch] text-[16px] font-light text-ink-soft md:text-[18.5px]">
-          Brandpop is a fully managed AI front desk. We build it, run it, monitor
-          it 24/7, and send you the report — while it answers your leads by text,
-          voice, and chat, in your name, around the clock.
+          Old estimates, missed calls, after-hours form fills. Our AI texts and
+          calls them back in your name and puts the appointment on your
+          calendar. We build it, run it, monitor it 24/7, and send you the
+          report.
         </p>
 
         <div className="mb-[34px] flex flex-wrap items-center gap-7">
@@ -103,19 +104,12 @@ export function Hero() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Book a 15-min demo
+            Book a list review
           </a>
           <a className="btn-ghost text-[13.5px]" href="#try">
             or chat with our AI right now ↓
           </a>
         </div>
-
-        <p className="font-mono text-[13px] text-ink-soft">
-          <span className="star-mark">*</span>&nbsp; database reactivation is
-          priced per result: a campaign fee to build and launch, then $300
-          for every appointment we book. the fee is what makes it real — for
-          both of us.
-        </p>
       </div>
 
       <SmsExhibit />

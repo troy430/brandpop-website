@@ -30,13 +30,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default:
-      "Brandpop* — Fully managed AI front desk for local businesses & franchises",
+      "Brandpop* — We book the jobs you already paid for",
     template: "%s | Brandpop*",
   },
   description:
-    "Brandpop answers, follows up, and books your leads by text, voice, and chat — 24/7, in your name. Database reactivation is priced per result: a campaign fee, then $300 per booked appointment.",
+    "Brandpop answers, follows up, and books your leads by text, voice, and chat — 24/7, in your name. Start with the old estimates sitting in your CRM.",
   keywords: [
-    "AI front desk",
+    "old estimate follow-up",
     "database reactivation",
     "AI voice receptionist",
     "speed to lead",
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Brandpop* — Fully managed AI front desk",
+    title: "Brandpop* — We book the jobs you already paid for",
     description:
-      "We build it, run it, monitor it 24/7, and send you the report. Database reactivation is priced per result: a campaign fee, then $300 per booked appointment.",
+      "We build it, run it, monitor it 24/7, and send you the report.",
     url: SITE.url,
     siteName: "Brandpop",
     type: "website",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brandpop* — Fully managed AI front desk",
+    title: "Brandpop* — We book the jobs you already paid for",
     description:
-      "AI that answers, follows up, and books your leads 24/7. Database reactivation: a campaign fee, then $300 per booked appointment.",
+      "AI that answers, follows up, and books your leads 24/7, starting with the old estimates you already paid for.",
   },
   robots: { index: true, follow: true },
 };
@@ -74,7 +74,7 @@ const jsonLd = {
       url: SITE.url,
       email: SITE.email,
       description:
-        "Fully managed AI front desk for local businesses and franchise brands: database reactivation, AI voice receptionist, speed to lead, live chat, and reputation management.",
+        "AI that turns old estimates and missed calls into booked appointments, fully managed: database reactivation, AI voice receptionist, speed to lead, live chat, and reputation management.",
     },
     {
       "@type": "WebSite",

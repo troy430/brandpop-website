@@ -8,8 +8,6 @@ import { SITE } from "@/lib/site";
 const navLinks = [
   { label: "services", href: "/#services" },
   { label: "try it live", href: "/#try" },
-  { label: "the math", href: "/#math" },
-  { label: "onboarding", href: "/get-started" },
 ];
 
 export function Navbar() {
@@ -41,7 +39,7 @@ export function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Book a demo
+            Book a list review
           </a>
         </nav>
 
@@ -73,7 +71,7 @@ export function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Book a demo
+              Book a list review
             </a>
           </nav>
         </div>
